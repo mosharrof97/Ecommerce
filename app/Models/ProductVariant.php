@@ -24,7 +24,15 @@ class ProductVariant extends Model
         'unit',
         'dimensions',
         'size',
+        'weight_unit',
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'weight' => 'decimal:3',
+        ];
+    }
 
     // protected $appends = ['price', 'discount_price'];
 

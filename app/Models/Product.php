@@ -18,6 +18,9 @@ class Product extends Model
         'product_type',
         'slug',
         'status',
+        'weight',
+        'weight_unit',
+
 
         'seller_id',  
         'price', 
@@ -26,9 +29,16 @@ class Product extends Model
         'SKU',
         'weight', 
         'dimensions',   
-        'image_url', 
+        'image_url',         
 
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'weight' => 'decimal:3',
+        ];
+    }
 
     /**
      * Get the translations for the product.

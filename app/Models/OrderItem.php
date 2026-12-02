@@ -19,6 +19,25 @@ class OrderItem extends Model
         'price',
         'discount',
         'discount_price',
+
+        // Shipping weight snapshot
+        'unit_weight',
+        'weight_unit',
+        'total_weight_kg',
+    ];
+
+//  protected function casts(): array
+//     {
+//         return [
+//                 'unit_weight' => 'decimal:3',
+//                 'total_weight_kg' => 'decimal:3',
+//             ];
+//     }
+
+    protected $casts = [
+        'quantity' => 'integer',
+        'unit_weight' => 'decimal:3',
+        'total_weight_kg' => 'decimal:3',
     ];
 
     
