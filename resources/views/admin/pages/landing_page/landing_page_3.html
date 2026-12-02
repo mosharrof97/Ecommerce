@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>১০০% খাঁটি অর্গানিক ও অ্যাগ্রো ফুড | স্পেশাল অফার ল্যান্ডিং পেজ</title>
+    
+    <!-- Google Fonts: Hind Siliguri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        /* ==========================================================================
+           CSS Custom Variables (Easy Theme Customization for Any Product Category)
+           ========================================================================== */
+        :root {
+            --primary: #4A2511;
+            --primary-dark: #2B1306;
+            --accent: #D97706;
+            --accent-light: #FEF3C7;
+            --bg-tint: #FFFBEB;
+            --bg-soft: #FEF9E7;
+            --cta-green: #15803D;
+            --cta-green-dark: #166534;
+            --text-main: #1F2937;
+            --border-color: #FDE68A;
+        }
+
+        /* Theme 2: Honey & Ghee (Royal Gold & Amber) */
+        body.theme-honey {
+            --primary: #78350F;
+            --primary-dark: #451A03;
+            --accent: #EAB308;
+            --accent-light: #FEF9C3;
+            --bg-tint: #FEFCE8;
+            --bg-soft: #FFFBEB;
+            --border-color: #FDE047;
+        }
+
+        /* Theme 3: Fresh Fish & Meat (Deep Teal & Crimson Freshness) */
+        body.theme-fresh {
+            --primary: #0F4C5C;
+            --primary-dark: #082F3A;
+            --accent: #DC2626;
+            --accent-light: #FEE2E2;
+            --bg-tint: #F0FDFA;
+            --bg-soft: #ECFEFF;
+            --border-color: #99F6E4;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-tint);
+            color: var(--text-main);
+            overflow-x: hidden;
+            transition: background-color 0.3s ease;
+            padding-bottom: 65px; /* Space for sticky mobile bar */
+        }
+
+        @media (min-width: 768px) {
+            body { padding-bottom: 0; }
+        }
+
+        /* ==========================================================================
+           Live Template Switcher Bar (Demo Control for Multi-Product Testing)
+           ========================================================================== */
+        .demo-switcher-bar {
+            background: #111827;
+            color: #F9FAFB;
+            font-size: 0.85rem;
+            border-bottom: 1px solid #374151;
+        }
+
+        .demo-btn {
+            border: 1px solid #4B5563;
+            background: #1F2937;
+            color: #E5E7EB;
+            font-size: 0.82rem;
+            padding: 4px 12px;
+            border-radius: 50px;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .demo-btn:hover, .demo-btn.active {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* ==========================================================================
+           Urgency Top Bar & Brand Header
+           ========================================================================== */
+        .urgency-bar {
+            background: linear-gradient(90deg, var(--primary-dark), var(--primary), var(--primary-dark));
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.92rem;
+            z-index: 1030;
+        }
+
+        .brand-navbar {
+            background: #ffffff;
+            border-bottom: 2px solid var(--border-color);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+        }
+
+        .brand-logo-box {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            color: #ffffff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .trust-pill-header {
+            background: #ECFDF5;
+            color: #065F46;
+            border: 1px solid #A7F3D0;
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 3px 12px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* ==========================================================================
+           Hero Section
+           ========================================================================== */
+        .hero-wrapper {
+            background: radial-gradient(circle at top right, var(--accent-light) 0%, var(--bg-tint) 65%);
+            border-bottom: 2px dashed var(--accent);
+            padding: 2.2rem 0 3rem 0;
+        }
+
+        .hero-badge {
+            background-color: var(--accent-light);
+            color: var(--primary);
+            border: 1px solid var(--accent);
+            font-weight: 700;
+            padding: 6px 16px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 0.95rem;
+        }
+
+        .hero-headline {
+            color: var(--primary);
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        .hero-price-card {
+            background: #ffffff;
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            padding: 1.1rem 1.4rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+        }
+
+        .regular-price {
+            text-decoration: line-through;
+            color: #9CA3AF;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .offer-price {
+            color: #DC2626;
+            font-size: 2.1rem;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        /* Countdown Timer */
+        .countdown-box {
+            background: var(--primary);
+            color: #ffffff;
+            border-radius: 14px;
+            padding: 1rem;
+            border: 2px solid var(--accent);
+        }
+
+        .time-unit {
+            background: #ffffff;
+            color: var(--primary);
+            border-radius: 10px;
+            padding: 6px 10px;
+            min-width: 62px;
+            text-align: center;
+        }
+
+        .time-val {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: #DC2626;
+            line-height: 1.1;
+        }
+
+        .time-lbl {
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+
+        /* Primary CTA Button */
+        .btn-order-primary {
+            background: linear-gradient(135deg, #16A34A 0%, var(--cta-green) 100%);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.2rem;
+            padding: 14px 30px;
+            border-radius: 50px;
+            border: 2px solid #BBF7D0;
+            box-shadow: 0 8px 20px rgba(21, 128, 61, 0.3);
+            transition: transform 0.2s, box-shadow 0.2s;
+            animation: btnPulse 2.2s infinite;
+        }
+
+        .btn-order-primary:hover {
+            background: linear-gradient(135deg, var(--cta-green) 0%, var(--cta-green-dark) 100%);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        @keyframes btnPulse {
+            0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45); }
+            70% { box-shadow: 0 0 0 12px rgba(22, 163, 74, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+        }
+
+        /* Product Showcase Visual Card */
+        .showcase-card {
+            background: #ffffff;
+            border: 3px solid var(--accent);
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09);
+        }
+
+        .showcase-img-wrap {
+            position: relative;
+            background: var(--bg-soft);
+            height: 310px;
+            overflow: hidden;
+        }
+
+        .showcase-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .showcase-card:hover .showcase-img-wrap img {
+            transform: scale(1.04);
+        }
+
+        .floating-purity-pill {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(21, 128, 61, 0.95);
+            color: #ffffff;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ==========================================================================
+           Section Titles & Cards
+           ========================================================================== */
+        .section-title {
+            color: var(--primary);
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 75px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 4px;
+        }
+
+        .guarantee-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem 1.2rem;
+            text-align: center;
+            height: 100%;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .guarantee-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+            border-color: var(--accent);
+        }
+
+        .guarantee-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--accent-light);
+            color: var(--primary);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Variant & Package Showcase Cards */
+        .variant-showcase-card {
+            background: #ffffff;
+            border: 2px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.4rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s ease;
+        }
+
+        .variant-showcase-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+            transform: translateY(-4px);
+        }
+
+        .variant-tag {
+            background: var(--primary);
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 50px;
+        }
+
+        /* Reviews & FAQ */
+        .review-box {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.4rem;
+            height: 100%;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: var(--accent-light);
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border-color: var(--accent);
+        }
+
+        /* ==========================================================================
+           Checkout Section (#checkout)
+           ========================================================================== */
+        .checkout-area {
+            background: linear-gradient(180deg, var(--bg-tint) 0%, var(--accent-light) 100%);
+        }
+
+        .checkout-card {
+            background: #ffffff;
+            border: 2px solid var(--accent);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.09);
+            overflow: hidden;
+        }
+
+        .checkout-banner {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 1.3rem;
+            text-align: center;
+        }
+
+        /* Selectable Variant Cards inside Checkout */
+        .checkout-variant-item {
+            border: 2px solid #E5E7EB;
+            border-radius: 14px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background: #FAFAFA;
+            position: relative;
+        }
+
+        .checkout-variant-item.selected {
+            border-color: var(--cta-green);
+            background: #F0FDF4;
+            box-shadow: 0 4px 12px rgba(21, 128, 61, 0.12);
+        }
+
+        .qty-stepper {
+            display: inline-flex;
+            align-items: center;
+            border: 1.5px solid #D1D5DB;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #ffffff;
+        }
+
+        .qty-stepper button {
+            border: none;
+            background: #F3F4F6;
+            width: 34px;
+            height: 34px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+            transition: background 0.15s;
+        }
+
+        .qty-stepper button:hover {
+            background: var(--accent-light);
+        }
+
+        .qty-stepper span {
+            min-width: 38px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .delivery-option-box {
+            border: 1.5px solid #D1D5DB;
+            border-radius: 12px;
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .delivery-option-box.active {
+            border-color: var(--primary);
+            background: var(--bg-soft);
+        }
+
+        .summary-panel {
+            background: #F9FAFB;
+            border: 1.5px solid #E5E7EB;
+            border-radius: 16px;
+            padding: 1.4rem;
+        }
+
+        /* Sticky Mobile Bottom Bar */
+        .mobile-sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #ffffff;
+            border-top: 2px solid var(--accent);
+            padding: 10px 16px;
+            z-index: 1045;
+            box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================================================
+         0. LIVE MULTI-CATEGORY DEMO SWITCHER BAR
+         (Allows testing Jaggery, Honey/Ghee, and Fresh Fish/Meat with 1 click)
+         ========================================================================== -->
+    <div class="demo-switcher-bar py-2">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <span class="badge bg-warning text-dark">লাইভ ডেমো প্রিভিউ</span>
+                <span class="small text-light d-none d-sm-inline">যেকোনো পণ্যের জন্য টেমপ্লেটটি টেস্ট করুন:</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="demo-btn active" data-category="gur">🍯 খেজুরের গুড় (Combo/Variant)</button>
+                <button type="button" class="demo-btn" data-category="honeyGhee">🐝 খাঁটি মধু ও ঘি (Variant)</button>
+                <button type="button" class="demo-btn" data-category="fishMeat">🐟 তাজা মাছ ও মাংস (Single/Cut)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         1. TOP URGENCY BAR
+         ========================================================================== -->
+    <div class="urgency-bar py-2 text-center sticky-top">
+        <div class="container">
+            🚚 সারাদেশে ক্যাশ অন ডেলিভারি | অগ্রিম ১ টাকাও পেমেন্ট করতে হবে না
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         2. BRAND HEADER
+         ========================================================================== -->
+    <header class="brand-navbar py-3">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="brand-logo-box shadow-sm" id="brandIcon">🍯</div>
+                    <div>
+                        <h1 class="h4 fw-bold mb-1" style="color: var(--primary);" id="brandName">রাজশাহীর খাঁটি বাজার</h1>
+                        <span class="trust-pill-header">
+                            <i class="bi bi-patch-check-fill"></i> ১০০% অর্গানিক ও নিরাপদ খাদ্য
+                        </span>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center gap-2">
+                    <a href="tel:01700000000" class="btn btn-outline-dark rounded-pill fw-bold px-3 py-2 d-none d-md-inline-flex align-items-center gap-1">
+                        <i class="bi bi-telephone-fill text-success"></i> 017XX-XXXXXX
+                    </a>
+                    <a href="#checkout" class="btn btn-success rounded-pill fw-bold px-4 py-2 scroll-to-checkout shadow-sm">
+                        <i class="bi bi-bag-check-fill me-1"></i> অর্ডার করুন
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+         3. HERO SECTION
+         ========================================================================== -->
+    <section class="hero-wrapper">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <!-- Left Column: Offer Copy, Price Highlight, Timer & CTA -->
+                <div class="col-lg-7 text-center text-lg-start">
+                    <div class="hero-badge mb-3 shadow-sm" id="heroBadge">
+                        🌴 সরাসরি রাজশাহীর বাঘা ও চারঘাটের গাছিদের তৈরি
+                    </div>
+                    <h2 class="display-5 hero-headline mb-3" id="heroTitle">
+                        ৫ ধরনের খাঁটি খেজুরের গুড়ের স্পেশাল কম্বো প্যাক
+                    </h2>
+                    <p class="lead text-secondary fw-medium mb-4" id="heroSubtitle">
+                        একই প্যাকেজে পাচ্ছেন শীতের সেরা ৫ স্বাদের ১০০% কেমিক্যাল ও চিনিমুক্ত খাঁটি খেজুরের গুড়। পিঠা-পুলি, পায়েস কিংবা সকালের নাস্তায় আনুন গ্রামবাংলার আসল স্বাদ!
+                    </p>
+
+                    <!-- Price & Free Delivery Card -->
+                    <div class="hero-price-card mb-4">
+                        <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-between gap-3">
+                            <div>
+                                <div class="text-muted small fw-semibold">রেগুলার মূল্য: <span class="regular-price" id="heroRegPrice">১৩৫০/- টাকা</span></div>
+                                <div class="offer-price" id="heroOfferPrice">মাত্র ১০০০/- টাকা</div>
+                            </div>
+                            <div class="text-center text-lg-end">
+                                <span class="badge bg-success fs-6 px-3 py-2 rounded-pill mb-1" id="heroDeliveryBadge">
+                                    🚚 সারা দেশে ফ্রী ডেলিভারি
+                                </span>
+                                <div class="small fw-bold text-success">
+                                    <i class="bi bi-shield-lock-fill"></i> পণ্য হাতে পেয়ে টাকা পরিশোধ
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Bengali Countdown Timer -->
+                    <div class="countdown-box mb-4">
+                        <div class="text-center fw-bold text-warning mb-2">
+                            🔥 স্পেশাল ডিসকাউন্ট অফার শেষ হতে বাকি:
+                        </div>
+                        <div class="d-flex justify-content-center gap-2 gap-sm-3">
+                            <div class="time-unit">
+                                <div class="time-val" id="cdDays">০২</div>
+                                <div class="time-lbl">দিন</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-val" id="cdHours">১৪</div>
+                                <div class="time-lbl">ঘণ্টা</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-val" id="cdMins">৪৫</div>
+                                <div class="time-lbl">মিনিট</div>
+                            </div>
+                            <div class="time-unit">
+                                <div class="time-val" id="cdSecs">৩০</div>
+                                <div class="time-lbl">সেকেন্ড</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Primary Hero CTA -->
+                    <div class="d-grid d-sm-inline-block">
+                        <a href="#checkout" class="btn btn-order-primary scroll-to-checkout">
+                            এখনি অর্ডার করুন <i class="bi bi-arrow-down-circle-fill ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Product Visual Showcase Card -->
+                <div class="col-lg-5">
+                    <div class="showcase-card">
+                        <div class="showcase-img-wrap">
+                            <img id="heroProductImg" 
+                                 src="https://images.unsplash.com/photo-1606914501449-5a96b6ce24ca?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x450/4A2511/FDE68A?text=100%25+Pure+Organic+Product'"
+                                 alt="Organic Agro Product">
+                            <span class="floating-purity-pill">
+                                <i class="bi bi-award-fill me-1"></i> শতভাগ খাঁটি গ্যারান্টি
+                            </span>
+                        </div>
+                        <div class="p-3 p-sm-4 bg-white">
+                            <h5 class="fw-bold mb-2" style="color: var(--primary);" id="showcaseCaptionTitle">
+                                কম্বো প্যাকে যা যা পাচ্ছেন:
+                            </h5>
+                            <ul class="list-unstyled mb-0 small fw-semibold text-secondary" id="showcaseHighlights">
+                                <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i> খাঁটি চাক পাটালি, ঝোলা গুড় ও নলেন গুড়</li>
+                                <li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i> দানাদার গুড় ও নারকেল-তিলের স্পেশাল পাটালি</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i> এয়ারটাইট ফুড-গ্রেড বক্সে নিরাপদ ডেলিভারি</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. WHY CHOOSE US / PURITY & SOURCING GUARANTEE (4-Column Grid)
+         ========================================================================== -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title h2">কেন আমাদের থেকে নিশ্চিন্তে অর্ডার করবেন?</h2>
+                <p class="text-muted mt-2">আপনার পরিবারের সুস্বাস্থ্যের কথা ভেবে আমরা মানের ব্যাপারে কোনো আপস করি না</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-sm-6 col-lg-3">
+                    <div class="guarantee-card">
+                        <div class="guarantee-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <h5 class="fw-bold" style="color: var(--primary);">সরাসরি উৎস থেকে সংগৃহীত</h5>
+                        <p class="small text-muted mb-0">কোনো মধ্যস্বত্বভোগী ছাড়াই সরাসরি প্রান্তিক চাষী, গাছি ও খামারিদের কাছ থেকে সংগৃহীত।</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="guarantee-card">
+                        <div class="guarantee-icon"><i class="bi bi-shield-check"></i></div>
+                        <h5 class="fw-bold" style="color: var(--primary);">কেমিক্যাল ও প্রিজারভেটিভ মুক্ত</h5>
+                        <p class="small text-muted mb-0">১০০% প্রাকৃতিক ও ল্যাব-পরীক্ষিত; কোনো কৃত্রিম রঙ, চিনি বা ক্ষতিকর ফরমালিন নেই।</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="guarantee-card">
+                        <div class="guarantee-icon"><i class="bi bi-box-seam-fill"></i></div>
+                        <h5 class="fw-bold" style="color: var(--primary);">হাইজেনিক ফুড-গ্রেড প্যাকিং</h5>
+                        <p class="small text-muted mb-0">সম্পূর্ণ স্বাস্থ্যসম্মত উপায়ে লিক-প্রুফ ও ভ্যাকুয়াম/এয়ারটাইট প্যাকেজিংয়ে ডেলিভারি।</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <div class="guarantee-card">
+                        <div class="guarantee-icon"><i class="bi bi-cash-coin"></i></div>
+                        <h5 class="fw-bold" style="color: var(--primary);">পণ্য হাতে পেয়ে পেমেন্ট</h5>
+                        <p class="small text-muted mb-0">ডেলিভারিম্যানের সামনে পার্সেল খুলে মান যাচাই করে তারপর মূল্য পরিশোধের সুবিধা।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. PRODUCT DETAILS / VARIANT & PACKAGE SHOWCASE
+         (Supports Single Item Breakdown OR Weight/Cut Variants)
+         ========================================================================== -->
+    <section class="py-5 bg-white border-top border-bottom" style="border-color: var(--border-color) !important;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title h2" id="variantSectionTitle">প্যাকেজ ও ভ্যারিয়েন্ট সমূহ বেছে নিন</h2>
+                <p class="text-muted mt-2" id="variantSectionSubtitle">আপনার প্রয়োজন অনুযায়ী নিচের যেকোনো প্যাকেজ সিলেক্ট করে সরাসরি অর্ডার করুন</p>
+            </div>
+
+            <!-- Dynamic Variant / Item Cards Container -->
+            <div class="row g-4 justify-content-center" id="variantCardsContainer">
+                <!-- Populated dynamically via jQuery from PRODUCT_CONFIG -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. CUSTOMER REVIEWS & FAQ ACCORDION
+         ========================================================================== -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Customer Reviews -->
+            <div class="text-center mb-4">
+                <h2 class="section-title h2">সম্মানিত ক্রেতাদের অভিজ্ঞতা</h2>
+                <p class="text-muted mt-2">সারাদেশের হাজারো সন্তুষ্ট পরিবারের আস্থার প্রতীক</p>
+            </div>
+
+            <div class="row g-4 mb-5" id="reviewsContainer">
+                <!-- Populated dynamically per category -->
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <h3 class="fw-bold" style="color: var(--primary);">সাধারণ জিজ্ঞাসা (FAQ)</h3>
+                    </div>
+
+                    <div class="accordion shadow-sm rounded-4 overflow-hidden" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    ১. অর্ডার করার কত দিনের মধ্যে ডেলিভারি পাবো?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    ঢাকা সিটির ভেতরে ২৪ থেকে ৪৮ ঘণ্টার মধ্যে এবং ঢাকার বাইরে সারাদেশে ২ থেকে ৩ কর্মদিবসের মধ্যে হোম ডেলিভারি সম্পন্ন করা হয়। কাঁচা মাছ ও মাংসের ক্ষেত্রে কুলিং বক্সে ২৪ ঘণ্টার মধ্যে ডেলিভারি দেওয়া হয়।
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    ২. পণ্য হাতে পেয়ে চেক করে নেওয়ার সুযোগ আছে কি?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    জি হ্যাঁ! ডেলিভারিম্যানের সামনে পার্সেল খুলে পণ্যের ঘ্রাণ, ওজন ও গুণগত মান যাচাই করে তারপর টাকা পরিশোধ করবেন। মান পছন্দ না হলে সাথে সাথেই রিটার্ন করতে পারবেন।
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    ৩. পণ্যগুলো ঘরে কীভাবে সংরক্ষণ করবো?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-secondary">
+                                    গুড়, মধু ও ঘি শুকনো ও ঠান্ডা জায়গায় এয়ারটাইট পাত্রে রাখলে ৬ মাস থেকে ১ বছর পর্যন্ত ভালো থাকে। আর তাজা মাছ ও মাংস ডিপ ফ্রিজে সংরক্ষণ করলে দীর্ঘদিন টাটকা স্বাদ অটুট থাকে।
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. COMPLETE SINGLE & VARIANT E-COMMERCE CHECKOUT SECTION (#checkout)
+         ========================================================================== -->
+    <section id="checkout" class="checkout-area py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-11 col-xl-10">
+                    <div class="checkout-card">
+                        <div class="checkout-banner">
+                            <h2 class="h3 fw-bold mb-1">অর্ডার কনফার্ম করতে নিচের তথ্যগুলো পূরণ করুন</h2>
+                            <p class="mb-0 text-warning small fw-semibold">কোনো অগ্রিম টাকা লাগবে না — ১০০% ক্যাশ অন ডেলিভারি</p>
+                        </div>
+
+                        <div class="p-3 p-md-5">
+                            <form id="checkoutForm" novalidate>
+                                <!-- STEP 1: Product & Variant Selector -->
+                                <div class="mb-4">
+                                    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+                                        <h5 class="fw-bold mb-0" style="color: var(--primary);">
+                                            ১. প্যাকেজ / ভ্যারিয়েন্ট নির্বাচন করুন:
+                                        </h5>
+                                        <span class="badge bg-danger-subtle text-danger border border-danger px-3 py-1 rounded-pill" id="checkoutModeBadge">
+                                            Multi-Variant / Combo Mode
+                                        </span>
+                                    </div>
+
+                                    <div class="row g-3" id="checkoutVariantsGrid">
+                                        <!-- Rendered dynamically by jQuery -->
+                                    </div>
+                                </div>
+
+                                <hr class="my-4">
+
+                                <div class="row g-4">
+                                    <!-- STEP 2: Billing & Delivery Zone -->
+                                    <div class="col-lg-6">
+                                        <h5 class="fw-bold mb-3" style="color: var(--primary);">
+                                            ২. ডেলিভারি ঠিকানা দিন:
+                                        </h5>
+
+                                        <div class="mb-3">
+                                            <label for="custName" class="form-label fw-semibold">আপনার পুরো নাম <span class="text-danger">*</span></label>
+                                            <input type="text" class="form-control form-control-lg fs-6" id="custName" placeholder="যেমন: মো: মাহমুদুল হাসান" required>
+                                            <div class="invalid-feedback">অনুগ্রহ করে আপনার নাম লিখুন।</div>
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="custPhone" class="form-label fw-semibold">মোবাইল নম্বর (১১ ডিজিট) <span class="text-danger">*</span></label>
+                                            <input type="tel" class="form-control form-control-lg fs-6" id="custPhone" placeholder="017XXXXXXXX" maxlength="11" required>
+                                            <div class="invalid-feedback">সঠিক ১১ ডিজিটের বাংলাদেশি মোবাইল নম্বর দিন (013-019 দিয়ে শুরু)।</div>
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label for="custAddress" class="form-label fw-semibold">সম্পূর্ণ ঠিকানা (জেলা, থানা, বাসা/রোড) <span class="text-danger">*</span></label>
+                                            <textarea class="form-control fs-6" id="custAddress" rows="2" placeholder="বাসা নং, রোড নং, এলাকা, থানা ও জেলার নাম লিখুন..." required></textarea>
+                                            <div class="invalid-feedback">অনুগ্রহ করে আপনার বিস্তারিত ডেলিভারি ঠিকানা লিখুন।</div>
+                                        </div>
+
+                                        <!-- Delivery Zone Radio Selector -->
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">ডেলিভারি এলাকা সিলেক্ট করুন <span class="text-danger">*</span></label>
+                                            <div class="row g-2" id="deliveryZoneGroup">
+                                                <div class="col-6">
+                                                    <div class="delivery-option-box active" data-zone="dhaka" data-fee="60">
+                                                        <div class="form-check mb-0">
+                                                            <input class="form-check-input zone-radio" type="radio" name="deliveryZone" id="zoneDhaka" value="60" checked>
+                                                            <label class="form-check-label fw-bold small d-block" for="zoneDhaka" style="cursor:pointer;">
+                                                                ঢাকার ভেতরে
+                                                            </label>
+                                                            <span class="small text-muted zone-fee-label" data-default="৬০৳">৬০৳</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6">
+                                                    <div class="delivery-option-box" data-zone="outside" data-fee="120">
+                                                        <div class="form-check mb-0">
+                                                            <input class="form-check-input zone-radio" type="radio" name="deliveryZone" id="zoneOutside" value="120">
+                                                            <label class="form-check-label fw-bold small d-block" for="zoneOutside" style="cursor:pointer;">
+                                                                ঢাকার বাইরে (সারাদেশ)
+                                                            </label>
+                                                            <span class="small text-muted zone-fee-label" data-default="১২০৳">১২০৳</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="form-text text-success fw-semibold mt-1 d-none" id="freeShippingNotice">
+                                                <i class="bi bi-stars"></i> অভিনন্দন! এই প্যাকেজে ডেলিভারি চার্জ সম্পূর্ণ ফ্রী!
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- STEP 3: Live Order Summary Box -->
+                                    <div class="col-lg-6">
+                                        <h5 class="fw-bold mb-3" style="color: var(--primary);">
+                                            ৩. আপনার অর্ডারের হিসাব:
+                                        </h5>
+
+                                        <div class="summary-panel">
+                                            <div class="d-flex justify-content-between align-items-start border-bottom pb-3 mb-3">
+                                                <div class="pe-2">
+                                                    <div class="fw-bold text-dark" id="summaryTitle">৫ আইটেম খেজুর গুড় কম্বো (২.৫ কেজি)</div>
+                                                    <div class="small text-muted mt-1" id="summaryVariantMeta">ভ্যারিয়েন্ট: ২.৫ কেজি কম্বো প্যাক</div>
+                                                    
+                                                    <!-- Quantity Stepper -->
+                                                    <div class="mt-2 d-flex align-items-center gap-2">
+                                                        <span class="small fw-semibold text-secondary">পরিমাণ:</span>
+                                                        <div class="qty-stepper">
+                                                            <button type="button" id="btnQtyMinus">-</button>
+                                                            <span id="summaryQty">১</span>
+                                                            <button type="button" id="btnQtyPlus">+</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="text-end">
+                                                    <div class="fw-bold fs-5 text-dark" id="summaryItemTotal">১০০০৳</div>
+                                                    <small class="text-muted" id="summaryUnitPrice">(১০০০৳ / পিস)</small>
+                                                </div>
+                                            </div>
+
+                                            <div class="d-flex justify-content-between mb-2">
+                                                <span class="text-secondary fw-semibold">সাবটোটাল:</span>
+                                                <span class="fw-bold" id="summarySubtotal">১০০০৳</span>
+                                            </div>
+
+                                            <div class="d-flex justify-content-between mb-3">
+                                                <span class="text-secondary fw-semibold">ডেলিভারি চার্জ:</span>
+                                                <span class="fw-bold text-success" id="summaryShipping">ফ্রী (০৳)</span>
+                                            </div>
+
+                                            <div class="border-top pt-3 mb-3 d-flex justify-content-between align-items-center">
+                                                <span class="h5 fw-bold mb-0" style="color: var(--primary);">সর্বমোট বিল:</span>
+                                                <div class="text-end">
+                                                    <div class="h4 fw-bold text-danger mb-0" id="summaryGrandTotal">১০০০৳</div>
+                                                    <small class="text-muted" id="summaryGrandTotalEn">(1000 BDT)</small>
+                                                </div>
+                                            </div>
+
+                                            <!-- COD Badge -->
+                                            <div class="alert alert-success py-2 px-3 rounded-3 small mb-3 d-flex align-items-center gap-2">
+                                                <i class="bi bi-wallet2 fs-5"></i>
+                                                <div>
+                                                    <strong>ক্যাশ অন ডেলিভারি (COD):</strong> পণ্য হাতে পেয়ে ডেলিভারিম্যানকে টাকা পরিশোধ করবেন।
+                                                </div>
+                                            </div>
+
+                                            <button type="submit" class="btn btn-order-primary w-100 py-3 fs-5">
+                                                <i class="bi bi-check2-circle me-1"></i> অর্ডার কনফার্ম করুন (<span id="btnOrderTotal">১০০০৳</span>)
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. FOOTER & STICKY MOBILE BOTTOM BAR
+         ========================================================================== -->
+    <footer class="py-4 text-white" style="background-color: var(--primary-dark);">
+        <div class="container text-center">
+            <h5 class="fw-bold text-warning mb-1" id="footerBrandName">রাজশাহীর খাঁটি বাজার</h5>
+            <p class="small text-light opacity-75 mb-3">১০০% অর্গানিক, প্রাকৃতিক ও নিরাপদ খাদ্যের বিশ্বস্ত প্রতিষ্ঠান</p>
+            <div class="d-flex justify-content-center gap-2 mb-3">
+                <a href="tel:01700000000" class="btn btn-outline-light btn-sm rounded-pill px-3">
+                    <i class="bi bi-telephone-fill me-1"></i> হটলাইন: 017XX-XXXXXX
+                </a>
+                <a href="https://wa.me/8801700000000" target="_blank" class="btn btn-success btn-sm rounded-pill px-3">
+                    <i class="bi bi-whatsapp me-1"></i> WhatsApp অর্ডার
+                </a>
+            </div>
+            <div class="small text-secondary border-top border-secondary pt-3">
+                &copy; ২০২৬ সর্বস্বত্ব সংরক্ষিত | সারাদেশে হোম ডেলিভারি সুবিধা
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Bottom Bar -->
+    <div class="mobile-sticky-bar d-md-none">
+        <div class="d-flex align-items-center justify-content-between">
+            <div>
+                <div class="small text-muted lh-1">সর্বমোট বিল:</div>
+                <div class="fw-bold text-danger fs-5" id="mobileStickyPrice">১০০০৳</div>
+            </div>
+            <a href="#checkout" class="btn btn-success rounded-pill fw-bold px-4 py-2 scroll-to-checkout">
+                অর্ডার করুন <i class="bi bi-arrow-right-circle-fill ms-1"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         9. ORDER CONFIRMATION INVOICE MODAL
+         ========================================================================== -->
+    <div class="modal fade" id="invoiceModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow-lg">
+                <div class="modal-header bg-success text-white rounded-top-4">
+                    <h5 class="modal-title fw-bold">
+                        <i class="bi bi-patch-check-fill me-2"></i> অর্ডার সফলভাবে সম্পন্ন হয়েছে!
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4" id="printableInvoice">
+                    <div class="text-center mb-3">
+                        <span class="badge bg-success-subtle text-success border border-success px-3 py-1 rounded-pill mb-2">
+                            অর্ডার ইনভয়েস / রসিদ
+                        </span>
+                        <h4 class="fw-bold mb-1" style="color: var(--primary);">ধন্যবাদ, <span id="invName"></span>!</h4>
+                        <p class="small text-muted mb-0">আপনার অর্ডারটি গৃহীত হয়েছে। দ্রুতই আমাদের প্রতিনিধি কল করবেন।</p>
+                    </div>
+
+                    <div class="bg-light border rounded-3 p-3 small">
+                        <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                            <span class="text-muted">অর্ডার আইডি:</span>
+                            <span class="fw-bold text-dark" id="invOrderId">#ORD-1024</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="text-muted">পণ্যের নাম:</span>
+                            <span class="fw-bold text-dark text-end" id="invProduct"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="text-muted">পরিমাণ:</span>
+                            <span class="fw-bold text-dark" id="invQty"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="text-muted">মোবাইল নম্বর:</span>
+                            <span class="fw-bold text-dark" id="invPhone"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="text-muted">ডেলিভারি এলাকা:</span>
+                            <span class="fw-bold text-dark" id="invZone"></span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">ঠিকানা:</span>
+                            <span class="fw-bold text-dark text-end" id="invAddress"></span>
+                        </div>
+                        <div class="d-flex justify-content-between border-top pt-2 mt-2">
+                            <span class="fw-bold fs-6">সর্বমোট বিল (COD):</span>
+                            <span class="fw-bold text-danger fs-5" id="invTotal"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0 d-flex gap-2">
+                    <button type="button" class="btn btn-outline-secondary rounded-pill fw-semibold flex-fill" onclick="window.print()">
+                        <i class="bi bi-printer me-1"></i> প্রিন্ট / সেভ
+                    </button>
+                    <button type="button" class="btn btn-success rounded-pill fw-bold flex-fill" data-bs-dismiss="modal">
+                        ঠিক আছে
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery 3.7.1 & Bootstrap 5.3 JS Bundle -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        /* ==========================================================================
+           EASY PRODUCT CONFIGURATION OBJECT (PRODUCT_CONFIG)
+           Modify this single object to adapt the landing page for ANY product:
+           Gur, Honey, Ghee, Fresh Fish, Meat, Single Product, or Multi-Variant!
+           ========================================================================== */
+        const PRODUCT_CONFIG = {
+            gur: {
+                themeClass: "", // Default Warm Amber/Brown
+                icon: "🍯",
+                brandName: "রাজশাহীর খাঁটি বাজার",
+                heroBadge: "🌴 সরাসরি রাজশাহীর বাঘা ও চারঘাটের গাছিদের তৈরি",
+                heroTitle: "৫ ধরনের খাঁটি খেজুরের গুড়ের স্পেশাল কম্বো প্যাক",
+                heroSubtitle: "একই প্যাকেজে পাচ্ছেন শীতের সেরা ৫ স্বাদের ১০০% কেমিক্যাল ও চিনিমুক্ত খাঁটি খেজুরের গুড়। পিঠা-পুলি ও পায়েসে আনুন গ্রামবাংলার আসল স্বাদ!",
+                regPrice: "১৩৫০/- টাকা",
+                offerPrice: "মাত্র ১০০০/- টাকা",
+                deliveryBadge: "🚚 সারা দেশে ফ্রী ডেলিভারি",
+                image: "https://images.unsplash.com/photo-1606914501449-5a96b6ce24ca?auto=format&fit=crop&w=800&q=80",
+                captionTitle: "কম্বো প্যাকে যা যা পাচ্ছেন (মোট ২.৫ কেজি):",
+                highlights: [
+                    "খাঁটি চাক পাটালি (৫০০ গ্রাম) ও ঘন ঝোলা গুড় (৫০০ গ্রাম)",
+                    "স্পেশাল নলেন গুড় (৫০০ গ্রাম) ও দানাদার গুড় (৫০০ গ্রাম)",
+                    "নারকেল-তিলের স্পেশাল পাটালি (৫০০ গ্রাম)"
+                ],
+                modeLabel: "Multi-Variant / Combo Mode",
+                sectionTitle: "খেজুর গুড়ের প্যাকেজ ও কম্বো ভ্যারিয়েন্ট",
+                sectionSubtitle: "আপনার পরিবারের চাহিদা অনুযায়ী যেকোনো প্যাকেজ বেছে নিন",
+                variants: [
+                    {
+                        id: "gur_combo_1",
+                        badge: "সেরা অফার",
+                        title: "৫ আইটেম খেজুর গুড় কম্বো (২.৫ কেজি)",
+                        weight: "২.৫ কেজি (৫ x ৫০০ গ্রাম)",
+                        desc: "পাটালি + ঝোলা + নলেন + দানা + নারকেল পাটালি একসাথে।",
+                        price: 1000,
+                        oldPrice: 1350,
+                        freeShipping: true
+                    },
+                    {
+                        id: "gur_combo_2",
+                        badge: "ফ্যামিলি সেভার",
+                        title: "৫ আইটেম ডাবল ফ্যামিলি কম্বো (৫ কেজি)",
+                        weight: "৫ কেজি (২ সেট কম্বো)",
+                        desc: "নিজের পরিবার ও আত্মীয়দের উপহার দেওয়ার জন্য সেরা প্যাক।",
+                        price: 1900,
+                        oldPrice: 2700,
+                        freeShipping: true
+                    },
+                    {
+                        id: "gur_patali_1kg",
+                        badge: "সিঙ্গেল ভ্যারিয়েন্ট",
+                        title: "স্পেশাল জিরেন নলেন পাটালি (১ কেজি)",
+                        weight: "১ কেজি বক্স",
+                        desc: "ভোরের টাটকা রসের সুগন্ধি নলেন পাটালি গুড়।",
+                        price: 480,
+                        oldPrice: 550,
+                        freeShipping: false
+                    }
+                ],
+                reviews: [
+                    { name: "তানভীর আহমেদ, ঢাকা", text: "বক্সটা খোলার সাথে সাথেই পুরো ঘর নলেন গুড়ের ঘ্রাণে ভরে গেছে। পাটালিটা একদম নরম ও খাঁটি।" },
+                    { name: "ডা. ফারহানা ইসলাম, চট্টগ্রাম", text: "৫ রকমের গুড় একসাথে পাওয়ায় দারুণ সুবিধা হয়েছে। নারকেল-তিল পাটালিটা বাচ্চারা খুব পছন্দ করেছে।" },
+                    { name: "মাহবুবুর রহমান, সিলেট", text: "অগ্রিম টাকা ছাড়াই অর্ডার করেছিলাম। ২ দিনের মধ্যে হাতে পেয়েছি। একদম গ্রামের আসল স্বাদ!" }
+                ]
+            },
+
+            honeyGhee: {
+                themeClass: "theme-honey",
+                icon: "🐝",
+                brandName: "সুন্দরবন ও পাবনা অর্গানিক শপ",
+                heroBadge: "🌿 সুন্দরবনের চাকের মধু ও পাবনার খাঁটি গাওয়া ঘি",
+                heroTitle: "১০০% খাঁটি সুন্দরবনের মধু ও দানাদার গাওয়া ঘি কম্বো",
+                heroSubtitle: "কোনো প্রকার চিনি বা কৃত্রিম ফ্লেভার ছাড়াই সরাসরি মৌয়ালদের সংগৃহীত প্রাকৃতিক মধু এবং ঐতিহ্যবাহী কাঠের চুলায় তৈরি দানাদার গাওয়া ঘি।",
+                regPrice: "১৮৫০/- টাকা",
+                offerPrice: "মাত্র ১৪৫০/- টাকা",
+                deliveryBadge: "🚚 কম্বো প্যাকে ফ্রী ডেলিভারি",
+                image: "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80",
+                captionTitle: "কেন আমাদের মধু ও ঘি সেরা?",
+                highlights: [
+                    "সুন্দরবনের খলিশা ও গরান ফুলের ১০০% র' মধু",
+                    "পাবনার দেশি গরুর দুধের সর থেকে তৈরি দানাদার ঘি",
+                    "ল্যাব টেস্টেড ও ফুড-গ্রেড গ্লাস/পেট জারে প্যাকিং"
+                ],
+                modeLabel: "Weight & Combo Variants",
+                sectionTitle: "মধু ও গাওয়া ঘি-এর প্যাকেজ সমূহ",
+                sectionSubtitle: "সিঙ্গেল জার অথবা সাশ্রয়ী কম্বো প্যাক সিলেক্ট করুন",
+                variants: [
+                    {
+                        id: "hg_combo",
+                        badge: "বেস্ট সেলার কম্বো",
+                        title: "সুপার হেলথ কম্বো (১ কেজি মধু + ৫০০ গ্রাম ঘি)",
+                        weight: "১.৫ কেজি কম্বো",
+                        desc: "সুন্দরবনের চাকের মধু ১ কেজি ও পাবনার খাঁটি গাওয়া ঘি ৫০০ গ্রাম।",
+                        price: 1450,
+                        oldPrice: 1850,
+                        freeShipping: true
+                    },
+                    {
+                        id: "honey_1kg",
+                        badge: "সিঙ্গেল জার",
+                        title: "সুন্দরবনের খলিশা ফুলের খাঁটি মধু (১ কেজি)",
+                        weight: "১ কেজি জার",
+                        desc: "সরাসরি মৌয়ালদের কাছ থেকে সংগৃহীত প্রাকৃতিক র' হানি।",
+                        price: 850,
+                        oldPrice: 1000,
+                        freeShipping: false
+                    },
+                    {
+                        id: "ghee_1kg",
+                        badge: "প্রিমিয়াম ঘি",
+                        title: "পাবনার স্পেশাল দানাদার গাওয়া ঘি (১ কেজি)",
+                        weight: "১ কেজি জার",
+                        desc: "শাহী পোলাও, বিরিয়ানি ও গরম ভাতের সাথে অতুলনীয় স্বাদ।",
+                        price: 1350,
+                        oldPrice: 1550,
+                        freeShipping: true
+                    }
+                ],
+                reviews: [
+                    { name: "আরিফুল ইসলাম, মিরপুর", text: "ঘি-এর ঢাকনা খোলার পর যে শাহী ঘ্রাণ পেলাম, তা বহুদিন পর পেলাম। মধুটাও একদম খাঁটি।" },
+                    { name: "নুসরাত জাহান, উত্তরা", text: "কম্বো প্যাকটি নিয়েছি। প্যাকিং খুবই মজবুত ছিল, এক ফোঁটাও লিক করেনি। আবার অর্ডার করবো।" },
+                    { name: "কামরুল হাসান, খুলনা", text: "ফ্রিজ টেস্ট ও ওয়াটার টেস্ট করে দেখেছি, মধু ও ঘি দুটোই শতভাগ খাঁটি প্রমাণিত হয়েছে।" }
+                ]
+            },
+
+            fishMeat: {
+                themeClass: "theme-fresh",
+                icon: "🐟",
+                brandName: "ফ্রেশ ক্যাচ ও হালাল মিট বাজার",
+                heroBadge: "❄️ ফরমালিনমুক্ত নদীর তাজা মাছ ও হালাল দেশি মাংস",
+                heroTitle: "সরাসরি পদ্মা-মেঘনার তাজা মাছ ও খামারের ফ্রেশ মাংস",
+                heroSubtitle: "বরফ ও ফরমালিন ছাড়াই সরাসরি আড়ত ও নিজস্ব খামার থেকে রেডি-টু-কুক প্রসেসিং করে কুলিং বক্সে পৌঁছে দিচ্ছি আপনার রান্নাঘরে।",
+                regPrice: "১৬০০/- টাকা",
+                offerPrice: "মাত্র ১৩৫০/- টাকা",
+                deliveryBadge: "❄️ কুলিং বক্সে ২৪ ঘণ্টায় ডেলিভারি",
+                image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+                captionTitle: "আমাদের ফ্রেশ প্রসেসিং বৈশিষ্ট্য:",
+                highlights: [
+                    "সম্পূর্ণ হালাল উপায়ে জবাইকৃত ও স্বাস্থ্যসম্মতভাবে প্রসেসড",
+                    "আঁশ ছাড়ানো ও রেডি-টু-কুক কারি কাট / বোনলেস অপশন",
+                    "১০০% ফরমালিন ও কেমিক্যালমুক্ত তাজা স্বাদের নিশ্চয়তা"
+                ],
+                modeLabel: "Single / Cut & Weight Variants",
+                sectionTitle: "তাজা মাছ ও মাংসের কাট/ওজন বেছে নিন",
+                sectionSubtitle: "আপনার পছন্দমতো ওজন ও কাটিং স্টাইল সিলেক্ট করুন",
+                variants: [
+                    {
+                        id: "fish_hilsa",
+                        badge: "সিঙ্গেল প্রোডাক্ট",
+                        title: "পদ্মার তাজা ইলিশ মাছ (১.২ কেজি সাইজ - কাটা সহ)",
+                        weight: "১.২ কেজি (রেডি-টু-কুক)",
+                        desc: "আঁশ ছাড়িয়ে টুকরো করে ভ্যাকুয়াম প্যাক করা পদ্মার রুপালি ইলিশ।",
+                        price: 1550,
+                        oldPrice: 1800,
+                        freeShipping: true
+                    },
+                    {
+                        id: "beef_curry",
+                        badge: "জনপ্রিয় কাট",
+                        title: "দেশি গরুর ফ্রেশ কারি কাট মাংস (১ কেজি)",
+                        weight: "১ কেজি (হাড় ও মাংস সমানুপাতে)",
+                        desc: "হালাল উপায়ে প্রসেসড নরম ও তাজা গরুর কারি কাট মাংস।",
+                        price: 780,
+                        oldPrice: 850,
+                        freeShipping: false
+                    },
+                    {
+                        id: "beef_boneless",
+                        badge: "প্রিমিয়াম কাট",
+                        title: "দেশি গরুর স্পেশাল বোনলেস / সলিড মাংস (১ কেজি)",
+                        weight: "১ কেজি (হাড় ও চর্বি ছাড়া)",
+                        desc: "স্টেক, কাবাব বা ভুনা রান্নার জন্য ১০০% সলিড ফ্রেশ মাংস।",
+                        price: 980,
+                        oldPrice: 1100,
+                        freeShipping: false
+                    }
+                ],
+                reviews: [
+                    { name: "সাবরিনা চৌধুরী, ধানমন্ডি", text: "মাছগুলো একদম তাজা ছিল এবং খুব সুন্দরভাবে পরিষ্কার করে কাটা ছিল। রান্না করতে একদম ঝামেলা হয়নি।" },
+                    { name: "রাশেদুল করিম, বনানী", text: "বোনলেস বিফ অর্ডার করেছিলাম। কুলিং বক্সে একদম ফ্রেশ অবস্থায় পেয়েছি, মান অসাধারণ।" },
+                    { name: "তৌহিদুল আলম, গাজীপুর", text: "বাজারের ঝামেলা এড়াতে সেরা সমাধান। ওজন একদম ঠিকঠাক ছিল।" }
+                ]
+            }
+        };
+
+        /* ==========================================================================
+           STATE & INITIALIZATION
+           ========================================================================== */
+        let currentCategoryKey = "gur";
+        let selectedVariant = null;
+        let quantity = 1;
+        let deliveryCharge = 60;
+        let deliveryZoneName = "ঢাকার ভেতরে";
+
+        // Convert English numbers to Bengali digits
+        function toBn(num) {
+            const bn = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return num.toString().replace(/\d/g, d => bn[d]);
+        }
+
+        // Render entire page content based on selected category config
+        function loadCategoryTemplate(catKey) {
+            currentCategoryKey = catKey;
+            const cfg = PRODUCT_CONFIG[catKey];
+
+            // 1. Apply Theme Class
+            $('body').removeClass('theme-honey theme-fresh');
+            if (cfg.themeClass) {
+                $('body').addClass(cfg.themeClass);
+            }
+
+            // 2. Update Brand & Hero Section
+            $('#brandIcon').text(cfg.icon);
+            $('#brandName, #footerBrandName').text(cfg.brandName);
+            $('#heroBadge').text(cfg.heroBadge);
+            $('#heroTitle').text(cfg.heroTitle);
+            $('#heroSubtitle').text(cfg.heroSubtitle);
+            $('#heroRegPrice').text(cfg.regPrice);
+            $('#heroOfferPrice').text(cfg.offerPrice);
+            $('#heroDeliveryBadge').text(cfg.deliveryBadge);
+            $('#heroProductImg').attr('src', cfg.image);
+            $('#showcaseCaptionTitle').text(cfg.captionTitle);
+
+            let highlightsHtml = '';
+            cfg.highlights.forEach(item => {
+                highlightsHtml += `<li class="mb-1"><i class="bi bi-check-circle-fill text-success me-2"></i> ${item}</li>`;
+            });
+            $('#showcaseHighlights').html(highlightsHtml);
+
+            // 3. Render Variant / Package Showcase Cards (Section 5)
+            $('#variantSectionTitle').text(cfg.sectionTitle);
+            $('#variantSectionSubtitle').text(cfg.sectionSubtitle);
+            $('#checkoutModeBadge').text(cfg.modeLabel);
+
+            let showcaseCardsHtml = '';
+            let checkoutVariantsHtml = '';
+
+            cfg.variants.forEach((v, index) => {
+                const isFirst = index === 0;
+                const shippingTag = v.freeShipping 
+                    ? `<span class="badge bg-success">ফ্রী ডেলিভারি</span>` 
+                    : `<span class="badge bg-secondary-subtle text-dark">রেগুলার ডেলিভারি</span>`;
+
+                // Showcase Card HTML
+                showcaseCardsHtml += `
+                    <div class="col-md-6 col-lg-4">
+                        <div class="variant-showcase-card">
+                            <div>
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <span class="variant-tag">${v.badge}</span>
+                                    ${shippingTag}
+                                </div>
+                                <h5 class="fw-bold mb-2" style="color: var(--primary);">${v.title}</h5>
+                                <div class="small fw-semibold text-success mb-2"><i class="bi bi-box2 me-1"></i> ওজন/সাইজ: ${v.weight}</div>
+                                <p class="small text-muted mb-3">${v.desc}</p>
+                            </div>
+                            <div class="border-top pt-3">
+                                <div class="d-flex align-items-baseline gap-2 mb-3">
+                                    <span class="fs-4 fw-bold text-danger">${toBn(v.price)}৳</span>
+                                    <span class="text-muted text-decoration-line-through small">${toBn(v.oldPrice)}৳</span>
+                                </div>
+                                <button type="button" class="btn btn-outline-success w-100 rounded-pill fw-bold select-variant-and-scroll" data-variant-id="${v.id}">
+                                    এই প্যাকেজটি সিলেক্ট করুন <i class="bi bi-arrow-down-short"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                // Checkout Selector Card HTML
+                checkoutVariantsHtml += `
+                    <div class="col-md-4">
+                        <div class="checkout-variant-item h-100 ${isFirst ? 'selected' : ''}" data-variant-id="${v.id}">
+                            <div class="d-flex align-items-start gap-2">
+                                <input class="form-check-input mt-1" type="radio" name="checkoutVariant" ${isFirst ? 'checked' : ''}>
+                                <div class="w-100">
+                                    <div class="d-flex justify-content-between align-items-center mb-1">
+                                        <span class="badge bg-warning text-dark" style="font-size:0.72rem;">${v.badge}</span>
+                                        ${v.freeShipping ? '<span class="badge bg-success" style="font-size:0.7rem;">ফ্রী শিপিং</span>' : ''}
+                                    </div>
+                                    <div class="fw-bold small text-dark lh-sm mb-1">${v.title}</div>
+                                    <div class="text-muted" style="font-size:0.78rem;">${v.weight}</div>
+                                    <div class="fw-bold text-danger fs-5 mt-1">${toBn(v.price)}৳</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            $('#variantCardsContainer').html(showcaseCardsHtml);
+            $('#checkoutVariantsGrid').html(checkoutVariantsHtml);
+
+            // 4. Render Reviews
+            let reviewsHtml = '';
+            cfg.reviews.forEach(r => {
+                reviewsHtml += `
+                    <div class="col-md-4">
+                        <div class="review-box shadow-sm">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-warning">★★★★★</span>
+                                <span class="badge bg-success-subtle text-success small"><i class="bi bi-check-circle-fill"></i> ভেরিফায়েড ক্রেতা</span>
+                            </div>
+                            <p class="small text-secondary fst-italic mb-3">"${r.text}"</p>
+                            <div class="fw-bold small" style="color: var(--primary);">— ${r.name}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            $('#reviewsContainer').html(reviewsHtml);
+
+            // 5. Select first variant by default & recalculate checkout
+            selectedVariant = cfg.variants[0];
+            quantity = 1;
+            updateCheckoutSummary();
+        }
+
+        // Recalculate and update live checkout totals
+        function updateCheckoutSummary() {
+            if (!selectedVariant) return;
+
+            const subtotal = selectedVariant.price * quantity;
+            const isFreeShipping = selectedVariant.freeShipping;
+            const appliedShipping = isFreeShipping ? 0 : deliveryCharge;
+            const grandTotal = subtotal + appliedShipping;
+
+            // Update delivery zone visual hints
+            if (isFreeShipping) {
+                $('#freeShippingNotice').removeClass('d-none');
+                $('.zone-fee-label').text('ফ্রী (০৳)');
+                $('#summaryShipping').text('সম্পূর্ণ ফ্রী (০৳)');
+            } else {
+                $('#freeShippingNotice').addClass('d-none');
+                $('.zone-fee-label').each(function () {
+                    $(this).text($(this).data('default'));
+                });
+                $('#summaryShipping').text(toBn(appliedShipping) + '৳');
+            }
+
+            // Update Summary Panel & Sticky Mobile Bar
+            $('#summaryTitle').text(selectedVariant.title);
+            $('#summaryVariantMeta').text('ওজন/সাইজ: ' + selectedVariant.weight);
+            $('#summaryQty').text(toBn(quantity));
+            $('#summaryUnitPrice').text(`(${toBn(selectedVariant.price)}৳ / পিস)`);
+            $('#summaryItemTotal').text(toBn(subtotal) + '৳');
+            $('#summarySubtotal').text(toBn(subtotal) + '৳');
+            $('#summaryGrandTotal').text(toBn(grandTotal) + '৳');
+            $('#summaryGrandTotalEn').text(`(${grandTotal} BDT)`);
+            $('#btnOrderTotal').text(toBn(grandTotal) + '৳');
+            $('#mobileStickyPrice').text(toBn(grandTotal) + '৳');
+        }
+
+        $(document).ready(function () {
+            // Initialize default category (Gur)
+            loadCategoryTemplate('gur');
+
+            // Demo Category Switcher Click
+            $('.demo-btn').on('click', function () {
+                $('.demo-btn').removeClass('active');
+                $(this).addClass('active');
+                const cat = $(this).data('category');
+                loadCategoryTemplate(cat);
+            });
+
+            // Smooth scroll to #checkout
+            $(document).on('click', '.scroll-to-checkout', function (e) {
+                e.preventDefault();
+                $('html, body').animate({
+                    scrollTop: $('#checkout').offset().top - 45
+                }, 550);
+            });
+
+            // Select Variant from Showcase Section & Scroll to Checkout
+            $(document).on('click', '.select-variant-and-scroll', function () {
+                const vId = $(this).data('variant-id');
+                const cfg = PRODUCT_CONFIG[currentCategoryKey];
+                const found = cfg.variants.find(item => item.id === vId);
+                if (found) {
+                    selectedVariant = found;
+                    quantity = 1;
+                    $('.checkout-variant-item').removeClass('selected').find('input[type="radio"]').prop('checked', false);
+                    $(`.checkout-variant-item[data-variant-id="${vId}"]`).addClass('selected').find('input[type="radio"]').prop('checked', true);
+                    updateCheckoutSummary();
+                }
+                $('html, body').animate({
+                    scrollTop: $('#checkout').offset().top - 45
+                }, 550);
+            });
+
+            // Select Variant directly inside Checkout
+            $(document).on('click', '.checkout-variant-item', function () {
+                const vId = $(this).data('variant-id');
+                const cfg = PRODUCT_CONFIG[currentCategoryKey];
+                const found = cfg.variants.find(item => item.id === vId);
+                if (found) {
+                    selectedVariant = found;
+                    $('.checkout-variant-item').removeClass('selected').find('input[type="radio"]').prop('checked', false);
+                    $(this).addClass('selected').find('input[type="radio"]').prop('checked', true);
+                    updateCheckoutSummary();
+                }
+            });
+
+            // Quantity Stepper (+ / -)
+            $('#btnQtyPlus').on('click', function () {
+                if (quantity < 20) {
+                    quantity++;
+                    updateCheckoutSummary();
+                }
+            });
+
+            $('#btnQtyMinus').on('click', function () {
+                if (quantity > 1) {
+                    quantity--;
+                    updateCheckoutSummary();
+                }
+            });
+
+            // Delivery Zone Selection
+            $('.delivery-option-box').on('click', function () {
+                $('.delivery-option-box').removeClass('active');
+                $(this).addClass('active');
+                $(this).find('.zone-radio').prop('checked', true);
+
+                deliveryCharge = parseInt($(this).data('fee'));
+                deliveryZoneName = $(this).data('zone') === 'dhaka' ? 'ঢাকার ভেতরে' : 'ঢাকার বাইরে (সারাদেশ)';
+                updateCheckoutSummary();
+            });
+
+            // Live Countdown Timer
+            let countdownSecs = (2 * 86400) + (14 * 3600) + (45 * 60) + 30;
+            setInterval(function () {
+                if (countdownSecs <= 0) countdownSecs = 86400;
+                const d = Math.floor(countdownSecs / 86400);
+                const h = Math.floor((countdownSecs % 86400) / 3600);
+                const m = Math.floor((countdownSecs % 3600) / 60);
+                const s = countdownSecs % 60;
+
+                $('#cdDays').text(toBn(String(d).padStart(2, '0')));
+                $('#cdHours').text(toBn(String(h).padStart(2, '0')));
+                $('#cdMins').text(toBn(String(m).padStart(2, '0')));
+                $('#cdSecs').text(toBn(String(s).padStart(2, '0')));
+                countdownSecs--;
+            }, 1000);
+
+            // Numeric-only restriction for BD Mobile Phone
+            $('#custPhone').on('input', function () {
+                this.value = this.value.replace(/[^0-9]/g, '');
+            });
+
+            // Checkout Form Validation & Invoice Modal Generation
+            $('#checkoutForm').on('submit', function (e) {
+                e.preventDefault();
+                let valid = true;
+
+                const nameEl = $('#custName');
+                if ($.trim(nameEl.val()).length < 2) {
+                    nameEl.addClass('is-invalid');
+                    valid = false;
+                } else {
+                    nameEl.removeClass('is-invalid').addClass('is-valid');
+                }
+
+                const phoneEl = $('#custPhone');
+                const phoneRegex = /^01[3-9]\d{8}$/;
+                if (!phoneRegex.test($.trim(phoneEl.val()))) {
+                    phoneEl.addClass('is-invalid');
+                    valid = false;
+                } else {
+                    phoneEl.removeClass('is-invalid').addClass('is-valid');
+                }
+
+                const addrEl = $('#custAddress');
+                if ($.trim(addrEl.val()).length < 5) {
+                    addrEl.addClass('is-invalid');
+                    valid = false;
+                } else {
+                    addrEl.removeClass('is-invalid').addClass('is-valid');
+                }
+
+                if (!valid) {
+                    $('html, body').animate({
+                        scrollTop: $('.is-invalid').first().offset().top - 100
+                    }, 350);
+                    return;
+                }
+
+                // Calculate Final Invoice Data
+                const subtotal = selectedVariant.price * quantity;
+                const shipping = selectedVariant.freeShipping ? 0 : deliveryCharge;
+                const total = subtotal + shipping;
+                const orderCode = '#ORD-' + Math.floor(1000 + Math.random() * 9000);
+
+                $('#invName').text($.trim(nameEl.val()));
+                $('#invOrderId').text(orderCode);
+                $('#invProduct').text(selectedVariant.title);
+                $('#invQty').text(`${toBn(quantity)} টি (${selectedVariant.weight})`);
+                $('#invPhone').text($.trim(phoneEl.val()));
+                $('#invZone').text(deliveryZoneName + (shipping === 0 ? ' (ফ্রী ডেলিভারি)' : ` (${toBn(shipping)}৳)`));
+                $('#invAddress').text($.trim(addrEl.val()));
+                $('#invTotal').text(`${toBn(total)}৳ (${total} BDT)`);
+
+                const modal = new bootstrap.Modal(document.getElementById('invoiceModal'));
+                modal.show();
+            });
+        });
+    </script>
+</body>
+</html>
